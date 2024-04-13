@@ -1,0 +1,2 @@
+Cooking system strictly follows set recipes, so missing one item or having too much of something would result in a ruined dish.
+You can check known recipes via IC->recipes verb. The recipes don't change so once you know them you can make them without unlocking. To unlock new recipes you need to level up your cooking skill.
