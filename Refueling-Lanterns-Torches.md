@@ -1,0 +1,2 @@
+If your lantern runs out, don't throw it away, you can refuel it with a new candle which is made out of tallow.
+The same applies to a used torch, simply use any type of wheat on the stick to refuel it.
