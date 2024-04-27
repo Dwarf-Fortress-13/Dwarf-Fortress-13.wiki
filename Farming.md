@@ -34,7 +34,7 @@ You might have already tried to plant tree seeds into regular plots and noticed 
 |*empty pot*|*pot with dirt*|*watered pot*|*pot with sapling*|*pot with older sapling*|
 
 </div>
-Once the sapling has grown into a large enough stage (see lat image), you can pull it out with your hands and plant it somewhere else to fully grow by holding it in one hand and a shovel in another. Make sure to do it quick enough, otherwise it will die. Same applies to it staying too long in a pot.
+Once the sapling has grown into a large enough stage (see last image), you can pull it out with your hands and plant it somewhere else to fully grow by holding it in one hand and a shovel in another. Make sure to do it quick enough, otherwise it will die. Same applies to it staying too long in a pot.
 <div align="center">
 
 | ![image](https://github.com/Dwarf-Fortress-13/Dwarf-Fortress-13/assets/32306994/02f83fdd-20e6-41b2-b43a-6714789dbe25) |
