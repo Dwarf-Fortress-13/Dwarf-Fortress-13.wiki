@@ -1,5 +1,25 @@
 There are two production methods for alcohol in the game.
+
+
 ## Brewery
-The brewery is responsible for everything beer-like. Simply put water and grains inside the left part, fire it up and put a barrel onto the right part and wait. Depending on the used wheat type you get different beers. Cave wheat will result in cave wheat beer and barley will result in barley beer.
+The brewery is responsible for everything beer-like. To start, [build](https://github.com/Dwarf-Fortress-13/Dwarf-Fortress-13/wiki/Crafting-and-Building#building):
+- a brewery
+- a quern 
+- a loom 
+- a barrel.
+<br>and [grow](https://github.com/Dwarf-Fortress-13/Dwarf-Fortress-13/wiki/Farming):
+- cave wheat/barley
+- pig tails/cotton
+
+Once you are ready, make string yarn from pig tails/cotton and process it on a loom into cloth. Then make a grain sack. Now you have everything to make some beer. Start by grinding cave wheat/barley into grains, and collect them with grain sack. Go over to your brewery and place the grains inside alongside some water. You don't have to do the exact ratio, just the minimum amount of 10u of each. Then, heat up the brewery, place a barrel on the right side and wait. Over time you will get some beer flowing into the barrel.
 ## Demijohn
-This is your fermentation station, here you can make wine and vinegar. Simply fill it with pure juice (apple juice for example) and wait some time. Make sure to remove all wine from the demijohn otherwise, it will turn into vinegar.
+This is your fermentation station, here you can make wine and vinegar.To start, [build](https://github.com/Dwarf-Fortress-13/Dwarf-Fortress-13/wiki/Crafting-and-Building#building):
+- a demijohn
+- a press
+- a barrel.
+<br>and [grow](https://github.com/Dwarf-Fortress-13/Dwarf-Fortress-13/wiki/Farming) any suitable produce:
+- sweet pods
+- apples
+- plump helmets
+- etc..
+<br>When you are ready, juice the produce in a press and transfer the juice into the demijohn. Make sure this is the only liquid inside. Now you just wait. The demijohn will start fermenting the juice into its alcohol variant over time. Make sure to check on it occasionally and transfer all of it into a barrel, otherwise it will ferment into vinegar.
